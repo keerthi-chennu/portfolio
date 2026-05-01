@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Joy - Get in touch for projects and collaboration">
+    <title>Joy | Contact</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="site-header" id="site-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo"><span class="logo-bracket">&lt;</span><span class="logo-text">MyPortfolio</span><span class="logo-bracket">/&gt;</span></a>
+            <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation">
+                <span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span>
+            </button>
+            <nav class="main-nav" id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="projects.html" class="nav-link">Projects</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero"><div class="container">
+            <h1 class="page-title animate-fade-up">Contact Me</h1>
+            <p class="page-subtitle animate-fade-up delay-1">Let's work together</p>
+        </div></section>
+
+        <!-- CONTACT FORM SECTION -->
+        <!-- This form uses various input types: text, email, radio, checkbox, textarea -->
+        <section class="contact-section" id="contact-form-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Info -->
+                    <div class="contact-info animate-fade-up">
+                        <h2>Get In Touch</h2>
+                        <p>Feel free to reach out! I'd love to hear about your project or just say hello.</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <span class="contact-icon">📧</span>
+                                <div><h4>Email</h4><p>joy@example.com</p></div>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">📱</span>
+                                <div><h4>Phone</h4><p>+91 XXXXX XXXXX</p></div>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">📍</span>
+                                <div><h4>Location</h4><p>Vijayawada, India</p></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <!-- action="php/contact_handler.php" sends data to PHP backend -->
+                    <!-- method="POST" sends data securely via POST method -->
+                    <div class="contact-form-wrapper animate-fade-up delay-1">
+                        <form id="contact-form" action="php/contact_handler.php" method="POST" novalidate>
+                            <!-- Text Input: Full Name -->
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" placeholder="Joy" required>
+                                <span class="error-message" id="name-error"></span>
+                            </div>
+
+                            <!-- Email Input -->
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" placeholder="joy@example.com" required>
+                                <span class="error-message" id="email-error"></span>
+                            </div>
+
+                            <!-- Password Input (for demo purposes) -->
+                            <div class="form-group">
+                                <label for="password">Password (min 8 chars) *</label>
+                                <input type="password" id="password" name="password" placeholder="Enter password" required minlength="8">
+                                <span class="error-message" id="password-error"></span>
+                            </div>
+
+                            <!-- Text Input: Subject -->
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" placeholder="Project inquiry">
+                            </div>
+
+                            <!-- RADIO BUTTONS: Inquiry Type -->
+                            <div class="form-group">
+                                <label>Inquiry Type</label>
+                                <div class="radio-group">
+                                    <label class="radio-label">
+                                        <input type="radio" name="inquiry_type" value="general" checked>
+                                        <span class="radio-custom"></span> General
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="inquiry_type" value="project">
+                                        <span class="radio-custom"></span> Project
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="inquiry_type" value="hiring">
+                                        <span class="radio-custom"></span> Hiring
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- TEXTAREA: Message -->
+                            <div class="form-group">
+                                <label for="message">Your Message *</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                                <span class="error-message" id="message-error"></span>
+                            </div>
+
+                            <!-- CHECKBOX: Terms agreement -->
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="agree" name="agree" required>
+                                    <span class="checkbox-custom"></span>
+                                    I agree to be contacted regarding my inquiry
+                                </label>
+                                <span class="error-message" id="agree-error"></span>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                                Send Message 🚀
+                            </button>
+
+                            <!-- Success/Error message area -->
+                            <div class="form-status" id="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer" id="site-footer">
+        <div class="container footer-content">
+            <div class="footer-info"><a href="index.html" class="footer-logo"><span class="logo-bracket">&lt;</span><span class="logo-text">MyPortfolio</span><span class="logo-bracket">/&gt;</span></a><p>Building the web, one line of code at a time.</p></div>
+            <div class="footer-links"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+            <div class="footer-social"><h4>Connect</h4><div class="social-links"><a href="https://github.com" target="_blank" class="social-link"><span>GitHub</span></a><a href="https://linkedin.com" target="_blank" class="social-link"><span>LinkedIn</span></a></div></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 Joy's Portfolio. All rights reserved. Made with ❤️</p></div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Joy - Background, education, and skills">
+    <title>Joy | About Me</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="site-header" id="site-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo" id="logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">MyPortfolio</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <nav class="main-nav" id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link active">About</a></li>
+                    <li><a href="projects.html" class="nav-link">Projects</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- PAGE HERO -->
+        <section class="page-hero" id="about-hero">
+            <div class="container">
+                <h1 class="page-title animate-fade-up">About Me</h1>
+                <p class="page-subtitle animate-fade-up delay-1">Get to know me better</p>
+            </div>
+        </section>
+
+        <!-- ABOUT CONTENT -->
+        <section class="about-section" id="about-content">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image animate-fade-up">
+                        <div class="image-frame">
+                            <img src="images/profile.jpg" alt="Joy - Web Developer"
+                                 onerror="this.src='https://placehold.co/400x500/1a1a2e/e94560?text=Joy'">
+                            <div class="image-decoration"></div>
+                        </div>
+                    </div>
+                    <div class="about-text animate-fade-up delay-1">
+                        <h2>Who Am I?</h2>
+                        <p>Hi! I'm <strong>Joy</strong>, a passionate beginner web developer currently pursuing B.Tech in Computer Science. I love creating beautiful, functional websites that solve real-world problems.</p>
+                        <p>I started coding during my college days because I was fascinated by how websites work behind the scenes. Now I build full-stack projects using HTML, CSS, JavaScript, PHP, and MySQL — and I'm always eager to learn more!</p>
+                        <div class="about-details">
+                            <div class="detail-item">
+                                <span class="detail-label">📍 Location:</span>
+                                <span class="detail-value">Vijayawada, India</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">🎓 Education:</span>
+                                <span class="detail-value">B.Tech CSE, JNTUGV</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">💼 Status:</span>
+                                <span class="detail-value">Open to opportunities</span>
+                            </div>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary">Let's Connect →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION TABLE with thead, tbody, tfoot -->
+        <section class="table-section" id="education-section">
+            <div class="container">
+                <h2 class="section-title">Education & Experience</h2>
+                <p class="section-subtitle">My learning journey</p>
+                <div class="table-wrapper">
+                    <table class="info-table" id="education-table">
+                        <thead>
+                            <tr>
+                                <th>Year</th>
+                                <th>Program / Course</th>
+                                <th>Institution</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2025 - Present</td>
+                                <td>Full Stack Web Development Online Internship</td>
+                                <td>Apex Planet</td>
+                                <td><span class="status-badge status-current">In Progress</span></td>
+                            </tr>
+                            <tr>
+                                <td>2022 - 2026</td>
+                                <td>B.Tech Computer Science & Engineering</td>
+                                <td>Jawaharlal Nehru Technological University Gurjada, Vizianagaram (JNTUGV)</td>
+                                <td><span class="status-badge status-current">In Progress</span></td>
+                            </tr>
+                            <tr>
+                                <td>2020 - 2022</td>
+                                <td>12th Grade (MPC - Science)</td>
+                                <td>Sri Chaitanya Junior College</td>
+                                <td><span class="status-badge status-done">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>2023</td>
+                                <td>HTML & CSS Basics</td>
+                                <td>FreeCodeCamp</td>
+                                <td><span class="status-badge status-done">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>2024</td>
+                                <td>JavaScript Fundamentals</td>
+                                <td>Udemy</td>
+                                <td><span class="status-badge status-done">Completed</span></td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="3"><strong>Total Courses & Programs</strong></td>
+                                <td><strong>5</strong></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERESTS -->
+        <section class="interests-section" id="interests">
+            <div class="container">
+                <h2 class="section-title">Interests & Hobbies</h2>
+                <div class="interests-grid">
+                    <div class="interest-card"><span class="interest-icon">💻</span><h3>Coding</h3></div>
+                    <div class="interest-card"><span class="interest-icon">📚</span><h3>Reading</h3></div>
+                    <div class="interest-card"><span class="interest-icon">🎮</span><h3>Gaming</h3></div>
+                    <div class="interest-card"><span class="interest-icon">🎵</span><h3>Music</h3></div>
+                    <div class="interest-card"><span class="interest-icon">📸</span><h3>Photography</h3></div>
+                    <div class="interest-card"><span class="interest-icon">✈️</span><h3>Traveling</h3></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer" id="site-footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <a href="index.html" class="footer-logo">
+                    <span class="logo-bracket">&lt;</span><span class="logo-text">MyPortfolio</span><span class="logo-bracket">/&gt;</span>
+                </a>
+                <p>Building the web, one line of code at a time.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Connect</h4>
+                <div class="social-links">
+                    <a href="https://github.com" target="_blank" class="social-link"><span>GitHub</span></a>
+                    <a href="https://linkedin.com" target="_blank" class="social-link"><span>LinkedIn</span></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Joy's Portfolio. All rights reserved. Made with ❤️</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

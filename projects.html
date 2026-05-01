@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Joy's Projects - Showcase of web development work">
+    <title>Joy | Projects</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="site-header" id="site-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo"><span class="logo-bracket">&lt;</span><span class="logo-text">MyPortfolio</span><span class="logo-bracket">/&gt;</span></a>
+            <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation">
+                <span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span>
+            </button>
+            <nav class="main-nav" id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="projects.html" class="nav-link active">Projects</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero"><div class="container">
+            <h1 class="page-title animate-fade-up">My Projects</h1>
+            <p class="page-subtitle animate-fade-up delay-1">Things I've built and learned from</p>
+        </div></section>
+
+        <!-- PROJECTS GRID -->
+        <section class="projects-section" id="projects-list">
+            <div class="container">
+                <!-- Filter Buttons -->
+                <div class="filter-buttons" id="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="html-css">HTML/CSS</button>
+                    <button class="filter-btn" data-filter="javascript">JavaScript</button>
+                    <button class="filter-btn" data-filter="php">PHP/MySQL</button>
+                </div>
+
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card" data-category="html-css" id="project-1">
+                        <div class="project-image">
+                            <img src="images/project1.jpg" alt="Portfolio Website" onerror="this.src='https://placehold.co/600x400/1a1a2e/e94560?text=Portfolio'">
+                            <div class="project-overlay"><a href="#" class="btn btn-small">Live Demo</a></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Portfolio Website</h3>
+                            <p>Responsive portfolio built with HTML5, CSS3 Flexbox/Grid, and JavaScript interactivity.</p>
+                            <div class="project-tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JS</span></div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card" data-category="php" id="project-2">
+                        <div class="project-image">
+                            <img src="images/project2.jpg" alt="Contact Form" onerror="this.src='https://placehold.co/600x400/16213e/0f3460?text=Contact+Form'">
+                            <div class="project-overlay"><a href="#" class="btn btn-small">Live Demo</a></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Contact Form System</h3>
+                            <p>Full-stack contact form with PHP backend, MySQL database, and CRUD operations.</p>
+                            <div class="project-tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">CRUD</span></div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card" data-category="javascript" id="project-3">
+                        <div class="project-image">
+                            <img src="images/project3.jpg" alt="Task Manager" onerror="this.src='https://placehold.co/600x400/1a1a2e/533483?text=Task+Manager'">
+                            <div class="project-overlay"><a href="#" class="btn btn-small">Live Demo</a></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Task Manager App</h3>
+                            <p>Interactive to-do application with DOM manipulation and local storage.</p>
+                            <div class="project-tags"><span class="tag">JavaScript</span><span class="tag">DOM</span></div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="project-card" data-category="html-css" id="project-4">
+                        <div class="project-image">
+                            <img src="images/project4.jpg" alt="Landing Page" onerror="this.src='https://placehold.co/600x400/0a192f/64ffda?text=Landing+Page'">
+                            <div class="project-overlay"><a href="#" class="btn btn-small">Live Demo</a></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Product Landing Page</h3>
+                            <p>Modern landing page with CSS animations, gradients, and responsive design.</p>
+                            <div class="project-tags"><span class="tag">HTML5</span><span class="tag">CSS3</span></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- MULTIMEDIA SECTION: image, video, iframe -->
+        <section class="multimedia-section" id="multimedia">
+            <div class="container">
+                <h2 class="section-title">Multimedia Showcase</h2>
+                <p class="section-subtitle">Images, videos, and embedded content</p>
+                <div class="media-grid">
+                    <!-- IMAGE element -->
+                    <div class="media-card" id="media-image">
+                        <h3>📸 Image</h3>
+                        <img src="https://placehold.co/600x400/1a1a2e/e94560?text=Project+Screenshot" alt="Project screenshot example" class="media-content">
+                        <p>Project screenshot example</p>
+                    </div>
+                    <!-- VIDEO element -->
+                    <div class="media-card" id="media-video">
+                        <h3>🎬 Video</h3>
+                        <video controls class="media-content" poster="https://placehold.co/600x400/16213e/0f3460?text=Video+Poster">
+                            <source src="images/demo.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <p>Demo video (add your own .mp4 file)</p>
+                    </div>
+                    <!-- IFRAME element -->
+                    <div class="media-card" id="media-iframe">
+                        <h3>🌐 Embedded Content (iframe)</h3>
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video" class="media-content" allowfullscreen loading="lazy"></iframe>
+                        <p>Embedded YouTube video via iframe</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer" id="site-footer">
+        <div class="container footer-content">
+            <div class="footer-info"><a href="index.html" class="footer-logo"><span class="logo-bracket">&lt;</span><span class="logo-text">MyPortfolio</span><span class="logo-bracket">/&gt;</span></a><p>Building the web, one line of code at a time.</p></div>
+            <div class="footer-links"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+            <div class="footer-social"><h4>Connect</h4><div class="social-links"><a href="https://github.com" target="_blank" class="social-link"><span>GitHub</span></a><a href="https://linkedin.com" target="_blank" class="social-link"><span>LinkedIn</span></a></div></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 Joy's Portfolio. All rights reserved. Made with ❤️</p></div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

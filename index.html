@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta tags for SEO and responsive design -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Joy's Portfolio - Web Developer from Vijayawada, India">
+    <title>Joy | Portfolio</title>
+
+    <!-- Google Font: Inter for modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- External CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ========== HEADER SECTION ========== -->
+    <!-- The header contains the site logo/name and navigation -->
+    <header class="site-header" id="site-header">
+        <div class="container header-content">
+            <!-- Logo / Site Name -->
+            <a href="index.html" class="logo" id="logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">MyPortfolio</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <!-- Hamburger menu button for mobile -->
+            <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <!-- NAV: Navigation links to all pages -->
+            <nav class="main-nav" id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active" id="nav-home">Home</a></li>
+                    <li><a href="about.html" class="nav-link" id="nav-about">About</a></li>
+                    <li><a href="projects.html" class="nav-link" id="nav-projects">Projects</a></li>
+                    <li><a href="contact.html" class="nav-link" id="nav-contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main>
+        <!-- HERO SECTION: The first thing visitors see -->
+        <section class="hero-section" id="hero">
+            <div class="hero-particles" id="particles"></div>
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <p class="hero-greeting animate-fade-up">Hello, I'm</p>
+                    <h1 class="hero-name animate-fade-up delay-1" id="hero-name">Joy</h1>
+                    <p class="hero-role animate-fade-up delay-2">
+                        <span class="typewriter" id="typewriter"></span>
+                        <span class="cursor">|</span>
+                    </p>
+                    <p class="hero-description animate-fade-up delay-3">
+                        A passionate web developer from Vijayawada, India. Currently pursuing
+                        B.Tech CSE at JNTUGV. Welcome to my digital space!
+                    </p>
+                    <div class="hero-buttons animate-fade-up delay-4">
+                        <a href="projects.html" class="btn btn-primary" id="view-work-btn">View My Work</a>
+                        <a href="contact.html" class="btn btn-outline" id="contact-btn">Get in Touch</a>
+                    </div>
+                </div>
+                <div class="hero-visual animate-fade-up delay-3">
+                    <div class="hero-shape">
+                        <div class="code-window">
+                            <div class="code-dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <pre class="code-text"><code><span class="code-keyword">const</span> <span class="code-var">developer</span> = {
+  <span class="code-prop">name</span>: <span class="code-string">"Joy"</span>,
+  <span class="code-prop">skills</span>: [<span class="code-string">"HTML"</span>, <span class="code-string">"CSS"</span>, <span class="code-string">"JS"</span>],
+  <span class="code-prop">passion</span>: <span class="code-string">"Building the web"</span>,
+  <span class="code-prop">available</span>: <span class="code-bool">true</span>
+};</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator" id="scroll-indicator">
+                <span>Scroll Down</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION: Show what technologies you know -->
+        <section class="skills-section" id="skills">
+            <div class="container">
+                <h2 class="section-title">Skills & Technologies</h2>
+                <p class="section-subtitle">Technologies I work with</p>
+
+                <!-- Using CSS Grid to layout skill cards -->
+                <div class="skills-grid">
+                    <div class="skill-card" id="skill-html">
+                        <div class="skill-icon">🌐</div>
+                        <h3>HTML5</h3>
+                        <p>Semantic markup and accessible web structure</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="90%" style="width: 0%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card" id="skill-css">
+                        <div class="skill-icon">🎨</div>
+                        <h3>CSS3</h3>
+                        <p>Modern layouts with Flexbox, Grid & animations</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85%" style="width: 0%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card" id="skill-js">
+                        <div class="skill-icon">⚡</div>
+                        <h3>JavaScript</h3>
+                        <p>Interactive & dynamic web experiences</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75%" style="width: 0%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card" id="skill-php">
+                        <div class="skill-icon">🐘</div>
+                        <h3>PHP</h3>
+                        <p>Server-side logic and backend development</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="70%" style="width: 0%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card" id="skill-mysql">
+                        <div class="skill-icon">🗄️</div>
+                        <h3>MySQL</h3>
+                        <p>Database design and management</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="65%" style="width: 0%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card" id="skill-git">
+                        <div class="skill-icon">📦</div>
+                        <h3>Git & GitHub</h3>
+                        <p>Version control and collaboration</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="70%" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED PROJECTS PREVIEW -->
+        <section class="featured-section" id="featured">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">Some of my recent work</p>
+
+                <div class="featured-grid">
+                    <!-- ARTICLE: Each project is wrapped in an article tag -->
+                    <article class="project-card" id="featured-project-1">
+                        <div class="project-image">
+                            <img src="images/project1.jpg" alt="Portfolio Website Project"
+                                 onerror="this.src='https://placehold.co/600x400/1a1a2e/e94560?text=Portfolio+Website'">
+                            <div class="project-overlay">
+                                <a href="projects.html" class="btn btn-small">View Details</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Portfolio Website</h3>
+                            <p>A responsive personal portfolio built with HTML, CSS, and JavaScript.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" id="featured-project-2">
+                        <div class="project-image">
+                            <img src="images/project2.jpg" alt="Contact Form Project"
+                                 onerror="this.src='https://placehold.co/600x400/16213e/0f3460?text=Contact+Form'">
+                            <div class="project-overlay">
+                                <a href="projects.html" class="btn btn-small">View Details</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Contact Form System</h3>
+                            <p>A full-stack contact form with PHP backend and MySQL database.</p>
+                            <div class="project-tags">
+                                <span class="tag">PHP</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">CRUD</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" id="featured-project-3">
+                        <div class="project-image">
+                            <img src="images/project3.jpg" alt="Task Manager Project"
+                                 onerror="this.src='https://placehold.co/600x400/1a1a2e/533483?text=Task+Manager'">
+                            <div class="project-overlay">
+                                <a href="projects.html" class="btn btn-small">View Details</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Task Manager</h3>
+                            <p>An interactive to-do app with local storage and DOM manipulation.</p>
+                            <div class="project-tags">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">DOM</span>
+                                <span class="tag">LocalStorage</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="section-cta">
+                    <a href="projects.html" class="btn btn-primary">See All Projects →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER SECTION ========== -->
+    <footer class="site-footer" id="site-footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <a href="index.html" class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>
+                    <span class="logo-text">MyPortfolio</span>
+                    <span class="logo-bracket">/&gt;</span>
+                </a>
+                <p>Building the web, one line of code at a time.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Connect</h4>
+                <div class="social-links">
+                    <a href="https://github.com" target="_blank" class="social-link" id="github-link" aria-label="GitHub">
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" class="social-link" id="linkedin-link" aria-label="LinkedIn">
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="mailto:joy@example.com" class="social-link" id="email-link" aria-label="Email">
+                        <span>Email</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Joy's Portfolio. All rights reserved. Made with ❤️</p>
+        </div>
+    </footer>
+
+    <!-- External JavaScript file -->
+    <script src="js/script.js"></script>
+</body>
+</html>
